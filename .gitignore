@@ -1,0 +1,27 @@
+# Build output
+**/target/
+**/*.class
+
+
+.env
+**/application-local.properties
+**/application-secrets.properties
+
+# IDE
+.idea/
+*.iml
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Maven wrapper
+# .mvn/wrapper/maven-wrapper.jar
